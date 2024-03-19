@@ -2,7 +2,7 @@ Welcome to the TreePPL Wiki!
 
 New things (in reverse-chronological order):
 
-- [Supported Miking versions](Supported%20Miking%20versions.md) 2024-03-19
+- [Supported Miking versions](Supported%20Miking%20versions) 2024-03-19
 - [Merging PRs](Merging%20PRs.md) 2024-03-19
 - [Maintainers](Maintainers.md) 2024-03-19
 - Minutes from [2024-02-12](2024‐02‐12.md) 
