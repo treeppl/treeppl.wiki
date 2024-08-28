@@ -37,8 +37,5 @@ Additional participants: David
     - Have Python TreePPL and R TreePPL, which package the TreePPL compiler as data and those get released
 - Perhaps getting rid of the environment variables (only `mi` and `tpplc` should be dependencies)?
 
-![[Drawing 2024-08-27 17.17.06.excalidraw.svg]]
-
-
 ![[TPPL Minutes from 2024-08-27-1.png]]
 
