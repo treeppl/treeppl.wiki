@@ -1,15 +1,11 @@
----
+
 title: TreePPL - Meeting with Jan, Tim, and David to Discuss Python Things
-allDay: true
 date: 2024-08-27
-completed: 
-activity: "[[TreePPL]]"
 participants:
   - "[[Jan Kudlicka]]"
   - "[[Tim Virgulay]]"
   - "[[Viktor Senderov]]"
   - "[[David Broman]]"
----
 
 ## Discussion 1
 
@@ -36,6 +32,3 @@ Additional participants: David
     - We have the core TreePPL compiler in its own repo, this does not get an official release
     - Have Python TreePPL and R TreePPL, which package the TreePPL compiler as data and those get released
 - Perhaps getting rid of the environment variables (only `mi` and `tpplc` should be dependencies)?
-
-![[TPPL Minutes from 2024-08-27-1.png]]
-
