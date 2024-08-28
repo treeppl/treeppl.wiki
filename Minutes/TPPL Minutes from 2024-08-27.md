@@ -38,4 +38,3 @@ Additional participants: David
 - Perhaps getting rid of the environment variables (only `mi` and `tpplc` should be dependencies)?
 
 ![[Drawing 2024-08-27 17.17.06.excalidraw.svg]]
-![[Drawing 2024-08-27 17.17.06.excalidraw]]
