@@ -1,6 +1,6 @@
 # **07/11/2024**
 
-Participant : David, Emma, Guizem, Fredrik, Mariana, Tim, Viktor P.
+Participant : David, Emma, Gizem, Fredrik, Mariana, Tim, Viktor P.
 Note taker : Tim
 
 ## Information delivery
