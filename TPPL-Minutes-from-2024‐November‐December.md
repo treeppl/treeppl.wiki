@@ -9,7 +9,7 @@ Note taker : Tim
  - Using GitHub Discussions (Treeppl repo) to have formal discussion.
 
 ## Collective decision
- - Treeppl meeting every Thursday at Kista (10h) (can be modulate in slack)
+ - Treeppl meeting every Thursday at Kista 10h (dependent of availability - see Slack conversation for more details)
  - If a important decision need to be made collectively :
   1. Open a discussion on GitHub at least the Friday before the meeting
   2. Add and discuss proposals before the meeting
@@ -28,4 +28,4 @@ Note taker : Tim
  ### Long term 
  - Create package for miking/miking-dppl and TreePPL
 
-(NB : minute still under review by the participant)
+(NB : minute review by the participant)
