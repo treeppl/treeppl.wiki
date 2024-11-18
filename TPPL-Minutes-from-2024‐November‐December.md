@@ -28,4 +28,4 @@ Note taker : Tim
  ### Long term 
  - Create package for miking/miking-dppl and TreePPL
 
-(NB : minute review by the participant)
+(NB : minutes review by the participant)
