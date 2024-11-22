@@ -50,6 +50,6 @@ Note taker : Viktor P., Tim
  - Priority need to be setup right.
 
 ## Remote platform calculation
- - We agree to try to have one in the museum as a test for this year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
+ - We agree to try to have one in the museum as a test for the next year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
 
 (NB : minutes under reviewing process by the participant)
