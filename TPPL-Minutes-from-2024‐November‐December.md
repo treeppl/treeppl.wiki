@@ -29,3 +29,27 @@ Note taker : Tim
  - Create package for miking/miking-dppl and TreePPL
 
 (NB : minutes review by the participant)
+
+# **22/11/2024**
+
+Participant : David, Gizem, Fredrik, Tim, Viktor P.
+Note taker : Viktor P., Tim
+
+## Update about the last 2 weeks works.
+ - Put a Slack weekly todo list in place to following project advances (see Slack conversation for more details).
+ - Forks in the treeppl repo now point at the most recent compatible versions of miking and miking-dppl.
+ - miking-dppl fork has extra code (drift-kernel implementation). Temporary patch, need to be fix quick.
+ - Viktor P. is working on getting TreePPL and Miking/Miking-dppl compatible.
+
+## Continuous integration
+ - Miking group will soon deploy 3 different platform (Linux, Mac, Windows) for testing and bench-marking purposes.
+ - Give Miking a release number and release branch.
+
+## Involvement of TreePPL team in Miking development
+ - Not against if this is not too time consuming.
+ - Priority need to be setup right.
+
+## Remote platform calculation
+ - We agree to try to have one in the museum as a test for this year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
+
+(NB : minutes under reviewing process by the participant)
