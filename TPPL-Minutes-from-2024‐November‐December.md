@@ -52,4 +52,4 @@ Note taker : Viktor P., Tim
 ## Remote platform calculation
  - We agree to try to have one in the museum as a test for the next year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
 
-(NB : minutes under reviewing process by the participant)
+(NB : minutes review by the participant)
