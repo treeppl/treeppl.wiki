@@ -72,7 +72,7 @@ Note taker : Tim
 - Have a PR channel in Slack for review requests and a PR channel for urgent requests (if something is broken).
 - Maintainer (who will run tests and merge PRs accepted by the group):
 1. Viktor S. => TreePPL, 
-2. Marianna => treepplr, 
+2. Mariana => treepplr, 
 3. Jan => python-treeppl, 
 4. Everyone => treeppl.io
 
