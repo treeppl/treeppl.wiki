@@ -88,7 +88,7 @@ Note taker : Tim
 ### Miking Coreppl :
 - Tutorial for the algorithms already implemented.
 - Comparison of inference algorithms for phylogenetic models.
-- There is no plan to implement new inference algorithms next year from Miking group. 
+- There is no plan from Miking group side to implement new inference algorithms next year.
 
 ### Wishlist:
 
