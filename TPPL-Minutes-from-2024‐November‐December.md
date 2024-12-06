@@ -98,9 +98,11 @@ Note taker : Tim
 - Compilation more slower than expected
 
 ### Viktor S.
--- Seamless installation
--- Correction of the bug issues 15, 64
--- Close the issue (see Viktor documents)
+- Seamless installation
+- Correction of the bug issues 15, 64
+- Close the issue (see Viktor documents)
 
 ## Mariana
-- Efficient inferences 
+- Efficient inferences
+
+(NB : minutes not review by the participant)
