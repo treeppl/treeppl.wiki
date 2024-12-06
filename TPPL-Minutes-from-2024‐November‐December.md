@@ -91,11 +91,11 @@ Note taker : Tim
 - All algorithm have already be implement.
 
 ### Viktor P.
--- More robust testing of the code
--- Operator overloading
--- Test the model/algorithm
--- Flaws in the TreePPL language
--- Compilation more slower than expected
+- More robust testing of the code
+- Operator overloading
+- Test the model/algorithm
+- Flaws in the TreePPL language
+- Compilation more slower than expected
 
 ### Viktor S.
 -- Seamless installation
