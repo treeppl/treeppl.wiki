@@ -103,4 +103,4 @@ Note taker : Tim
 -- Close the issue (see Viktor documents)
 
 ## Mariana
--- Efficient inference 
+- Efficient inferences 
