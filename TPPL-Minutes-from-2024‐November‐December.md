@@ -89,7 +89,6 @@ Note taker : Tim
 - Tutorial for the algorithms already implemented.
 - Comparison of inference algorithms for phylogenetic models.
 - There is no plan to implement new inference algorithms next year from Miking group. 
-- Fredrik would like to see rejuvenation and sequential change of measure.
 
 ### Wishlist:
 
