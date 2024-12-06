@@ -53,3 +53,54 @@ Note taker : Viktor P., Tim
  - We agree to try to have one in the museum as a test for the next year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
 
 (NB : minutes review by the participant)
+
+# **05/12/2024**
+
+Participant : David, Gizem, Mariana, Tim, Viktor P., Viktor S.
+Note taker : Tim
+
+## Before the end of the year
+
+### Improvement of the documentation
+- Add Research bar.
+- Add a explanation about the type of documentation we use.
+- Complete the current documentation (use PR, see later point).
+- Cleaning the wiki / explain what the wiki is use for.
+
+### PR request
+- Use PR as the main channel to review code and accept TPPL update.
+- Have a PR channel for the review request and a PR channel for the urgent request (if something is broken).
+- Maintainer (people who will at the end accept the PR) :
+1. Viktor S. => TreePPL, 
+2. Marianna => treepplr, 
+3. Jan => python-treeppl, 
+4. Everyone => treeppl.io
+
+## About next year
+
+### Miking future
+- Current immutable data tensor will be replace by immutable structure (will not change the interface).
+- David cannot promise anymore a tutorial for next year.
+- Change in the boostraping incoming.
+- Miking will a have release cycle/ continuous integration test expected before April.
+- Open the black box. No debugger incoming => print statement at the compilation.
+
+### Miking Coreppl :
+- Tutorial for the algorithm already implement.
+- Comparison of algorithm with phylogenetic models.
+- All algorithm have already be implement.
+
+### Viktor P.
+-- More robust testing of the code
+-- Operator overloading
+-- Test the model/algorithm
+-- Flaws in the TreePPL language
+-- Compilation more slower than expected
+
+### Viktor S.
+-- Seamless installation
+-- Correction of the bug issues 15, 64
+-- Close the issue (see Viktor documents)
+
+## Mariana
+-- Efficient inference 
