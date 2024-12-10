@@ -80,7 +80,7 @@ Note taker : Tim
 
 ### Miking future
 - Current immutable data tensor will be replaced by immutable structure (will not change the interface).
-- David cannot promise anymore a tutorial for next year.
+- David would really like to create a tutorial related to inference algorithm implementation, but due to new work obligations at the division, he cannot promise a deadline. Hence, if someone else would like to volunteer to do it, it would be very welcome.
 - Change in the boostraping incoming.
 - Miking will have a release cycle/ continuous integration test expected before April.
 - Open the black box. No debugger incoming => print statements at the compilation.
