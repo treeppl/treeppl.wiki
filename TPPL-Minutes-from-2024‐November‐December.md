@@ -74,7 +74,7 @@ Note taker : Tim
 1. Viktor S. => TreePPL, 
 2. Mariana => treepplr, 
 3. Jan => python-treeppl, 
-4. Everyone => treeppl.io
+4. Everyone => TreePPL website
 
 ## About next year
 
