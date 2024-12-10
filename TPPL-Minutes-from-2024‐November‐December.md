@@ -73,7 +73,7 @@ Note taker : Tim
 - Maintainer (who will run tests and merge PRs accepted by the group):
 1. Viktor S. => TreePPL, 
 2. Mariana => treepplr, 
-3. Jan => python-treeppl, 
+3. Jan => treeppl-python, 
 4. Everyone => TreePPL website
 
 ## About next year
