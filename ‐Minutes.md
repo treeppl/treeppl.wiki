@@ -1,5 +1,5 @@
 Welcome to the TreePPL backlog !
-Here you can find meetings note.
+Here you can find meetings notes.
 
 Minutes (in reverse-chronological order):
 
