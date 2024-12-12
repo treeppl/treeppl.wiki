@@ -129,13 +129,13 @@ Note taker : Tim
 ### Development organization for next year
 - Algorithm implementation plan
 - Repartitions of the task between TreePPL team and Miking team
-- A Doodle will be provide to organize a meeting with everybody
+- A Doodle will be provided to organize a meeting in early January with everybody
 
 ### Wishlist
 
 - Emma
 1. Efficient inference
 
-No more meeting schedule this year, merry holidays and happy new year !
+No more meetings scheduled this year, merry holidays and happy new year !
 
-(NB : minutes under review by the participant)
+(NB : minutes under review by the participants)
