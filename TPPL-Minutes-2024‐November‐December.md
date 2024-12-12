@@ -89,21 +89,51 @@ Note taker : Tim
 - Tutorial for the algorithms already implemented.
 - Comparison of inference algorithms for phylogenetic models.
 
-### Wishlist:
+### Wishlist
 
-#### Viktor P.
-- More robust testing of the code
-- Operator overloading
-- Test the model/algorithm
-- Flaws in the TreePPL language
-- Compilation more slower than expected
+- Viktor P.
+1. More robust testing of the code
+2. Operator overloading
+3. Test the model/algorithm
+4. Flaws in the TreePPL language
+5. Compilation more slower than expected
 
-#### Viktor S.
-- Seamless installation
-- Correction of the bug issues 15, 64
-- Close issues listed in the google doc (link pinned in the paper channel)
+- Viktor S.
+1. Seamless installation
+2. Correction of the bug issues 15, 64
+3. Close issues listed in the google doc (link pinned in the paper channel)
 
-#### Mariana
-- Efficient inference for the host repertoire model
+- Mariana
+1. Efficient inference for the host repertoire model
 
 (NB : minutes review by the participant)
+
+# **12/12/2024**
+
+Participants : Emma, Mariana, Tim, Viktor S.
+Note taker : Tim
+
+## Before the end of the year
+
+### Contributor documentation
+- Transfert it from the wiki to the website
+- Create a special partition outside the [diátaxis](https://diataxis.fr/) approach and a landing page.
+
+### Website PR request
+- Accepted but need to verify if the search bar is working
+- If not pushing a correction to disable it
+
+## About next year
+
+### Development organization for next year
+- Algorithm implementation plan and repartitions of the task between TreePPL team and Miking team
+- A Doodle will be provide to organize a meeting with everybody
+
+### Wishlist
+
+- Emma
+1. Efficient inference
+
+No more meeting schedule this year, merry holidays and happy new year !
+
+(NB : minutes under review by the participant)
