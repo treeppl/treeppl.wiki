@@ -1,9 +1,5 @@
 Welcome to the TreePPL backlog !
-Here you can find meetings note and our intern documentation about howto (Merging-PRs, Maintains, etm).
-
-Internal doc :
-- [[Merging-PRs]] 2024-03-19
-- [[Maintainers]] 2024-03-19
+Here you can find meetings note.
 
 Minutes (in reverse-chronological order):
 
