@@ -116,8 +116,9 @@ Note taker : Tim
 ## Before the end of the year
 
 ### Contributor documentation
-- Transfert it from the wiki to the website
-- Create a special partition outside the [diátaxis](https://diataxis.fr/) approach and a landing page.
+- Transfer it from the wiki to the website
+- Create a special partition outside the [diátaxis](https://diataxis.fr/) approach
+- Landing page to orient contributor to the right topic
 
 ### Website PR request
 - Accepted but need to verify if the search bar is working
@@ -126,7 +127,8 @@ Note taker : Tim
 ## About next year
 
 ### Development organization for next year
-- Algorithm implementation plan and repartitions of the task between TreePPL team and Miking team
+- Algorithm implementation plan
+- Repartitions of the task between TreePPL team and Miking team
 - A Doodle will be provide to organize a meeting with everybody
 
 ### Wishlist
