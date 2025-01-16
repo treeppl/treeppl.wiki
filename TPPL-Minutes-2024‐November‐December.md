@@ -1,58 +1,34 @@
-# **07/11/2024**
+# **12/12/2024**
 
-Participant : David, Emma, Gizem, Fredrik, Mariana, Tim, Viktor P.
+Participants : Emma, Mariana, Tim, Viktor S.
 Note taker : Tim
 
-## Information delivery
- - Have a minute for each meeting on GitHub wiki (Treeppl repo). 1 page per year.
- - Using Slack as a chat for informal discussions and notifications for activity from the repo. 
- - Using GitHub Discussions (Treeppl repo) to have formal discussion.
+## Before the end of the year
 
-## Collective decision
- - Treeppl meeting every Thursday at Kista 10h (dependent of availability - see Slack conversation for more details)
- - If a important decision need to be made collectively :
-  1. Open a discussion on GitHub at least the Friday before the meeting
-  2. Add and discuss proposals before the meeting
-  3. Decide during the meeting
+### Contributor documentation
+- Transfer it from the wiki to the website
+- Create a special partition outside the [diátaxis](https://diataxis.fr/) approach
+- Landing page to orient contributor to the right topic
 
-## Dedicate remote calculation computer
- - Need to collect more information (Tim, Viktor P.)
- - Open a discussion next Friday (15/11/2054)
+### Website PR request
+- Accepted but need to verify if the search bar is working
+- If not pushing a correction to disable it
 
-## Treeppl installation
- ### Short term
- - Initialization of a continuous dev testing framework (Viktor P.)
- - Treeppl repo will provide :
-  1. Latest working version of Treeppl
-  2. Latest compatible version (with Treeppl) of Miking/Miking-dppl as a fork from miking repo
- ### Long term 
- - Create package for miking/miking-dppl and TreePPL
+## About next year
 
-(NB : minutes review by the participant)
+### Development organization for next year
+- Algorithm implementation plan
+- Repartitions of the task between TreePPL team and Miking team
+- A Doodle will be provided to organize a meeting in early January with everybody
 
-# **22/11/2024**
+### Wishlist
 
-Participant : David, Gizem, Fredrik, Tim, Viktor P.
-Note taker : Viktor P., Tim
+- Emma
+1. Efficient inference
 
-## Update about the last 2 weeks works.
- - Put a Slack weekly todo list in place to following project advances (see Slack conversation for more details).
- - Forks in the treeppl repo now point at the most recent compatible versions of miking and miking-dppl.
- - miking-dppl fork has extra code (drift-kernel implementation). Temporary patch, need to be fix quick.
- - Viktor P. is working on getting TreePPL and Miking/Miking-dppl compatible.
+No more meetings scheduled this year, merry holidays and happy new year !
 
-## Continuous integration
- - Miking group will soon deploy 3 different platform (Linux, Mac, Windows) for testing and bench-marking purposes.
- - Give Miking a release number and release branch.
-
-## Involvement of TreePPL team in Miking development
- - Not against if this is not too time consuming.
- - Priority need to be setup right.
-
-## Remote platform calculation
- - We agree to try to have one in the museum as a test for the next year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
-
-(NB : minutes review by the participant)
+(NB : minutes under review by the participants)
 
 # **05/12/2024**
 
@@ -108,34 +84,58 @@ Note taker : Tim
 
 (NB : minutes review by the participant)
 
-# **12/12/2024**
+# **22/11/2024**
 
-Participants : Emma, Mariana, Tim, Viktor S.
+Participant : David, Gizem, Fredrik, Tim, Viktor P.
+Note taker : Viktor P., Tim
+
+## Update about the last 2 weeks works.
+ - Put a Slack weekly todo list in place to following project advances (see Slack conversation for more details).
+ - Forks in the treeppl repo now point at the most recent compatible versions of miking and miking-dppl.
+ - miking-dppl fork has extra code (drift-kernel implementation). Temporary patch, need to be fix quick.
+ - Viktor P. is working on getting TreePPL and Miking/Miking-dppl compatible.
+
+## Continuous integration
+ - Miking group will soon deploy 3 different platform (Linux, Mac, Windows) for testing and bench-marking purposes.
+ - Give Miking a release number and release branch.
+
+## Involvement of TreePPL team in Miking development
+ - Not against if this is not too time consuming.
+ - Priority need to be setup right.
+
+## Remote platform calculation
+ - We agree to try to have one in the museum as a test for the next year. See this [post](https://github.com/treeppl/treeppl/discussions/77) for more details. 
+
+(NB : minutes review by the participant)
+
+# **07/11/2024**
+
+Participant : David, Emma, Gizem, Fredrik, Mariana, Tim, Viktor P.
 Note taker : Tim
 
-## Before the end of the year
+## Information delivery
+ - Have a minute for each meeting on GitHub wiki (Treeppl repo). 1 page per year.
+ - Using Slack as a chat for informal discussions and notifications for activity from the repo. 
+ - Using GitHub Discussions (Treeppl repo) to have formal discussion.
 
-### Contributor documentation
-- Transfer it from the wiki to the website
-- Create a special partition outside the [diátaxis](https://diataxis.fr/) approach
-- Landing page to orient contributor to the right topic
+## Collective decision
+ - Treeppl meeting every Thursday at Kista 10h (dependent of availability - see Slack conversation for more details)
+ - If a important decision need to be made collectively :
+  1. Open a discussion on GitHub at least the Friday before the meeting
+  2. Add and discuss proposals before the meeting
+  3. Decide during the meeting
 
-### Website PR request
-- Accepted but need to verify if the search bar is working
-- If not pushing a correction to disable it
+## Dedicate remote calculation computer
+ - Need to collect more information (Tim, Viktor P.)
+ - Open a discussion next Friday (15/11/2054)
 
-## About next year
+## Treeppl installation
+ ### Short term
+ - Initialization of a continuous dev testing framework (Viktor P.)
+ - Treeppl repo will provide :
+  1. Latest working version of Treeppl
+  2. Latest compatible version (with Treeppl) of Miking/Miking-dppl as a fork from miking repo
+ ### Long term 
+ - Create package for miking/miking-dppl and TreePPL
 
-### Development organization for next year
-- Algorithm implementation plan
-- Repartitions of the task between TreePPL team and Miking team
-- A Doodle will be provided to organize a meeting in early January with everybody
-
-### Wishlist
-
-- Emma
-1. Efficient inference
-
-No more meetings scheduled this year, merry holidays and happy new year !
-
-(NB : minutes under review by the participants)
+(NB : minutes review by the participant)
