@@ -1,4 +1,4 @@
-# **07/02/2025**
+# **06/02/2025**
 
 Participant : David, Erik, Gizem, Tim, Viktor P., Viktor S.
 Note taker : Tim
