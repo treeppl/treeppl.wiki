@@ -14,9 +14,9 @@ Note taker : Tim
 # Others topics
 - Urgent Pull request needs to be straight forward so no need to present it = In the case of not straight forward patch, use a fork and normal PR review.
 - Slack channel (meeting, PR, PR-urgent) invitation for all TreePPL project members.
-- Proposition : Have 1h TreePPL meeting => Advantage : keep Ada room Zoom material, 
-  - main discussion in this first hour
-  - others technicals discussions, the hours after.
+- Proposition : Have 1h TreePPL meeting => Advantage : keep the confort of Kista's Ada room video-conference material and lighten the agenda of the participant. 
+  - discussion about what is write in the agenda during this first hour.
+  - possible others technical discussions after in a other room.
 - Presentation by Viktor P. of the change in miking-dppl compiler to match the change in miking compiler
   - See draft [#192](https://github.com/miking-lang/miking-dppl/pull/192)
   - Discussions about the non support of Auto-differentiation. Discussion with miking team needed.
