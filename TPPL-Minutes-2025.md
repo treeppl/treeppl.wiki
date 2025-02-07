@@ -4,10 +4,10 @@ Participant : David, Erik, Gizem, Tim, Viktor P., Viktor S.
 Note taker : Tim
 
 # Work prioritization proposal (see discussion [#79](https://github.com/treeppl/treeppl/discussions/79)):
-  - Tim and Viktor P. are fairly confidence they need to do the first 3 items on the list in that order.
+  - Tim and Viktor P. are fairly confident they need to do the first three items on the list in that order.
   - Viktor P. = repeatability, Tim = gather the data and forge the test for efficiency.
   - Installation discussion : 
-    - Tim : less prioritize => the language is not simple enough to be handled by unfamiliar user and so the installation difficulty is not a problem for this type of user.
+    - Tim : less prioritize => the language is not simple enough to be handled by unfamiliars user and so the installation difficulty is not a problem for this type of user.
     - Viktor S. : disagreement because example of very skillful user in language but not in IT.
   - Agreement between the people present that proposal is a good work base for the next months but need a discussion with Fredrick to finalize the validation.
 
