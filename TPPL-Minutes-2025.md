@@ -8,7 +8,9 @@ Note taker : Tim
   - Viktor P. = repeatability, Tim = gather the data and forge the test for efficiency.
   - Installation discussion : 
     - Tim : not a prioritity => the language is not simple enough to be handled by unfamiliar users and so the installation difficulty is not a problem for this type of user.
-    - Viktor S. : disagrees, giving the example of very skillful users in language but not in IT.
+    - Viktor S:
+      - Installation needs to be prioritized to accommodate users who want to use predefined models on own data (not power users)
+      - Disagrees that the language is not simple: more precise formulation is not feature-complete, but in terms of simplicity, TreePPL rivals WebPPL and has been designed to be simpler than e.g. STAN or Birch
   - Agreement between the people present that proposal is a good work base for the next months but need a discussion with Fredrik to finalize the validation.
 
 # Others topics
