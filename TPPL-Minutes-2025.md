@@ -1,3 +1,14 @@
+# **13/02/2025**
+
+Participants : David, Emma, Erik, Gizem, Tim, Viktor P., Viktor S.
+Note taker : Tim
+
+- Organization of the Minutes
+  - Minutes will be lighter = agenda and decisions
+- Last updates on testing system
+- Benchmark framework proposition
+  - Report to next week (see discussions #
+
 # **06/02/2025**
 
 Participants : David, Erik, Gizem, Tim, Viktor P., Viktor S.
