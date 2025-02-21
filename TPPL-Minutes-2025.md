@@ -1,3 +1,13 @@
+# **20/02/2025**
+
+Participants : David, Emma, Erik, Gizem, Jan, Marianna, Tim, Viktor P., Viktor S.
+Note taker : Tim
+
+- Status update
+- Language design
+  - See discussion #...
+- Inference Algorithm last update
+
 # **13/02/2025**
 
 Participants : David, Emma, Erik, Gizem, Tim, Viktor P., Viktor S.
@@ -7,7 +17,7 @@ Note taker : Tim
   - Minutes will be lighter = agenda and decisions
 - Last updates on testing system
 - Benchmark framework proposition
-  - Report to next week (see discussions #
+  - Report to next week (see discussions #...)
 
 # **06/02/2025**
 
