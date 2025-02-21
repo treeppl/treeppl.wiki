@@ -5,7 +5,7 @@ Note taker : Tim
 
 - Status update
 - Language design
-  - See discussion #...
+  - See [Drift Kernel](https://github.com/treeppl/treeppl/issues/80), [Operator overloading](https://github.com/treeppl/treeppl/issues/81)
 - Inference Algorithm last update
 
 # **13/02/2025**
