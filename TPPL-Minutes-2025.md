@@ -1,3 +1,12 @@
+# **06/03/2025**
+
+Participants : David, Emma, Erik, Gizem, Marianna, Tim, Viktor P., Viktor S.
+Note taker : Tim
+
+- PR presentation (accepted)
+  - See [Update following Miking-change](https://github.com/treeppl/treeppl/pull/82), [Operator overloading](https://github.com/treeppl/treeppl/pull/83)
+- Discussions to integrate TreePPLr and TreePPL-python test in TreePPL test framework
+
 # **20/02/2025**
 
 Participants : David, Emma, Erik, Gizem, Jan, Marianna, Tim, Viktor P., Viktor S.
