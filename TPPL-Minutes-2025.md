@@ -5,6 +5,7 @@ Note taker : Tim
 
 - PR presentation (accepted)
   - See [Update following Miking-change](https://github.com/treeppl/treeppl/pull/82), [Operator overloading](https://github.com/treeppl/treeppl/pull/83)
+- Plan a special meeting about standard library design (see discussions #...)
 - Discussions to integrate TreePPLr and TreePPL-python test in TreePPL test framework
 
 # **20/02/2025**
