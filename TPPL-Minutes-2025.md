@@ -6,10 +6,10 @@ Note taker : Tim
 - PR presentation (accepted)
   - See [Tensor to matrix](https://github.com/treeppl/treeppl/pull/84)
 - Question about development organization
-  - Use pertinent branchs from developer fork if urgent features are needed
+  - Use pertinent branches from developer fork if urgent features are needed
 - Explicit drift kernels feature presentation by Viktor P
-- Update Inference method
-  - Keeping method if they pass test
+- Less used inference methods
+  - Keep only methods that pass tests
 
 # **06/03/2025**
 
