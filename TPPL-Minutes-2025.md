@@ -1,17 +1,17 @@
 # 27/03/2025
 
-Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Marianna, Tim, Viktor P.
+Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P.
 Note taker : Tim
 
 - int2float in JSON (see discussion [#85](https://github.com/treeppl/treeppl/discussions/85))
-- TreePPL distribution (see discussions [#87](https://github.com/treeppl/treeppl/discussions/87))
-- Debbuging experience (see discussions [#86](https://github.com/treeppl/treeppl/discussions/86))
+- Distributions missing in TreePPL (see discussion [#87](https://github.com/treeppl/treeppl/discussions/87))
+- Debbuging experience (see discussion [#86](https://github.com/treeppl/treeppl/discussions/86))
 - Mac installation => Docker Image
-- Can TreePPL observe a arbitrary expression ?
+- Can TreePPL observe an arbitrary expression?
 
 # **13/03/2025**
 
-Participants : David, Erik, Gizem, Jan, Marianna, Tim, Viktor P.
+Participants : David, Erik, Gizem, Jan, Mariana, Tim, Viktor P.
 Note taker : Tim
 
 - PR presentation (accepted)
@@ -24,7 +24,7 @@ Note taker : Tim
 
 # **06/03/2025**
 
-Participants : David, Emma, Erik, Gizem, Marianna, Tim, Viktor P., Viktor S.
+Participants : David, Emma, Erik, Gizem, Mariana, Tim, Viktor P., Viktor S.
 Note taker : Tim
 
 - PR presentation (accepted)
@@ -34,7 +34,7 @@ Note taker : Tim
 
 # **20/02/2025**
 
-Participants : David, Emma, Erik, Gizem, Jan, Marianna, Tim, Viktor P., Viktor S.
+Participants : David, Emma, Erik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S.
 Note taker : Tim
 
 - Status update
