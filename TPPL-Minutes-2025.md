@@ -1,3 +1,14 @@
+# 27/03/2025
+
+Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Marianna, Tim, Viktor P.
+Note taker : Tim
+
+- int2float in JSON (see discussion [#85](https://github.com/treeppl/treeppl/discussions/85))
+- TreePPL distribution (see discussions [#87](https://github.com/treeppl/treeppl/discussions/87))
+- Debbuging experience (see discussions [#86](https://github.com/treeppl/treeppl/discussions/86))
+- Mac installation => Docker Image
+- Can TreePPL observe a arbitrary expression ?
+
 # **13/03/2025**
 
 Participants : David, Erik, Gizem, Jan, Marianna, Tim, Viktor P.
