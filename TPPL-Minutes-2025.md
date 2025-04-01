@@ -51,7 +51,7 @@ Note taker : Tim
   - Minutes will be lighter = agenda and decisions
 - Last updates on testing system
 - Benchmark framework proposition
-  - Report to next week (see discussions #...)
+  - Report to ~~next~~ few week (see discussions [#89](https://github.com/treeppl/treeppl/discussions/89))
 
 # **06/02/2025**
 
