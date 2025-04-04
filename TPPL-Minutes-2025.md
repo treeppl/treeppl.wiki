@@ -1,3 +1,15 @@
+# 03/04/2025
+
+Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S.
+Note taker : Tim
+
+- Organization of TreePPL repository
+  - 1 model per directory + data in a sub-directory
+  - Run and compile command put in README
+- Benchmark framework project (see discussion [#89](https://github.com/treeppl/treeppl/discussions/89))
+- Metabarcoding model - inference speed with SMC (see discussion [#88](https://github.com/treeppl/treeppl/discussions/88))
+- Better way to specify flags in TreePPL
+
 # 27/03/2025
 
 Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P.
