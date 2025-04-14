@@ -1,3 +1,14 @@
+# 10/04/2025
+
+Participants : David, Fredrik, Gizem, Tim, Viktor P., Viktor S.
+Note taker : Tim
+
+- Discussion about the use of [TAPESTREE](https://thetapestree.com/) in the Benchmark
+- Bug hunting resolution
+- Status Update
+-- New flags (options) implementation
+- Need to finish the meeting 5 minutes earlier
+
 # 03/04/2025
 
 Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S.
