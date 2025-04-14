@@ -3,7 +3,7 @@
 Participants : David, Fredrik, Gizem, Tim, Viktor P., Viktor S.
 Note taker : Tim
 
-- Discussion about the use of [TAPESTREE](https://thetapestree.com/) in the Benchmark
+- Discussion about the use of TAPESTREE in the Benchmark
 - Bug hunting resolution
 - Status Update
 -- New flags (options) implementation
