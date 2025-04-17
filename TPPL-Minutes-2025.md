@@ -1,3 +1,13 @@
+# 16/04/2025
+
+Participants : Erik, Fredrik, Mariana, Tim, Viktor P.
+Note taker : Tim
+
+- PR accepted - [#90](https://github.com/treeppl/treeppl/pull/90) [#91](https://github.com/treeppl/treeppl/pull/91)
+  - Next week discussion about `thin-period` option name.
+- Discussion about the debug information.
+- Question about Mac compatibility.
+
 # 10/04/2025
 
 Participants : David, Fredrik, Gizem, Tim, Viktor P., Viktor S.
