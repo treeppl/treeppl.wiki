@@ -1,6 +1,7 @@
 # 05/05/2025
 
 Extra meeting regarding documentation.
+
 Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
 
 
