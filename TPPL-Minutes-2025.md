@@ -17,7 +17,7 @@ Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
 - Improve the overall installation 
 
 
-## Structure at top top-level menu
+## Structure at the top-level menu
 
 TreePPL 
   - Landing page
