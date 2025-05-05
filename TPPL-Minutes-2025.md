@@ -33,14 +33,14 @@ Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
      + Getting started
      + How to contribute with a tutorial
      + Using diversification models 
-     + **Model examples**
+   - **Model examples**
      + List of all models relevant for biologists…
-   - Language Reference
+   - **Language Reference**
      + Language constructs
      + Distributions
      + Inference methods
      + Standard library
-   - System
+   - **System**
      + Compiler overview
 
 * Publications 
