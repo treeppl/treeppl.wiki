@@ -19,37 +19,37 @@ Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
 
 ## Structure at the top-level menu
 
-TreePPL 
+* TreePPL 
   - Landing page
   - Should include what kind of problems TreePPL solves
 
-Installation
+* Installation
   - Stand-alone page, not linked to the tree
   - How to cite TreePPL
   - License information
 
-Documentation
-   Tutorials
-   - Getting started
-   - How to contribute with a tutorial
-   - Using diversification models 
-   Model examples
-   - List of all models relevant for biologists…
-   Language Reference
-   - Language constructs
-   - Distributions
-   - Inference methods
-   - Standard library
-   System
-   - Compiler overview
+* Documentation
+   - **Tutorials**
+     + Getting started
+     + How to contribute with a tutorial
+     + Using diversification models 
+     + **Model examples**
+     + List of all models relevant for biologists…
+   - Language Reference
+     + Language constructs
+     + Distributions
+     + Inference methods
+     + Standard library
+   - System
+     + Compiler overview
 
-Publications 
+* Publications 
   - Include this page when we have relevant publications
 
-Contributors
-- Current core team
-- Contributors
-- How to become a contributor
+* Contributors
+  - Current core team
+  - Contributors
+  - How to become a contributor
 
 
 
