@@ -1,12 +1,13 @@
 # 05/05/2025
 
-Extra meeting regarding documentation
+Extra meeting regarding documentation.
+Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
 
 
 ## Policy
 - Only publish mature pages
 - Use PRs as a way to update the webpage
-- Have very little "README" on Github, and instead link to the treeppl webpage
+- Have very little "README" on Github, and instead link to the TreePPL webpage
 
 ## Things to do now
 - Update funding
