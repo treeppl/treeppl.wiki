@@ -1,3 +1,59 @@
+# 05/05/2025
+
+Extra meeting regarding documentation
+
+
+Policy
+===============
+- Only publish mature pages
+- Use PRs as a way to update the webpage
+- Have very little "README" on Github, and instead link to the treeppl webpage
+
+Things to do now
+=================
+- Update funding
+- Update "Meet the Team"
+- Separate discussion about the landing page
+- Improve the overall installation 
+
+
+Structure at top top-level menu
+=====================
+
+TreePPL 
+  - Landing page
+  - Should include what kind of problems TreePPL solves
+
+Installation
+  - Stand-alone page, not linked to the tree
+  - How to cite TreePPL
+  - License information
+
+Documentation
+   Tutorials
+   - Getting started
+   - How to contribute with a tutorial
+   - Using diversification models 
+   Model examples
+   - List of all models relevant for biologists…
+   Language Reference
+   - Language constructs
+   - Distributions
+   - Inference methods
+   - Standard library
+   System
+   - Compiler overview
+
+Publications 
+  - Include this page when we have relevant publications
+
+Contributors
+- Current core team
+- Contributors
+- How to become a contributor
+
+
+
 # 16/04/2025
 
 Participants : Erik, Fredrik, Mariana, Tim, Viktor P.
