@@ -3,22 +3,19 @@
 Extra meeting regarding documentation
 
 
-Policy
-===============
+## Policy
 - Only publish mature pages
 - Use PRs as a way to update the webpage
 - Have very little "README" on Github, and instead link to the treeppl webpage
 
-Things to do now
-=================
+## Things to do now
 - Update funding
 - Update "Meet the Team"
 - Separate discussion about the landing page
 - Improve the overall installation 
 
 
-Structure at top top-level menu
-=====================
+## Structure at top top-level menu
 
 TreePPL 
   - Landing page
