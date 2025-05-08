@@ -4,7 +4,7 @@ Participants: Mariana, Emma, Jan, Erik, Viktor S, Gizem, David
 Note-taker: Viktor P
 
 - We like the policy proposals from the documentation meeting
-- Put documentation structure in a discussion
+- Put documentation structure in a [discussion](https://github.com/treeppl/treeppl/discussions/98)
 
 ## PRs
 - Viktor P: https://github.com/treeppl/treeppl/pull/94
