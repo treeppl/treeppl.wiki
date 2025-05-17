@@ -1,3 +1,13 @@
+# 15/05/2025
+
+Participants: Mariana, Fredrik, Emma, Erik, Viktor S, Gizem, Tim
+Note-taker: Tim
+
+- Erik's project.
+- Isabel presentation of TreePPL, at Evolution meetings in Georgia.
+- TODO list for June.
+- Website discussions.
+
 # 08/05/2025
 
 Participants: Mariana, Emma, Jan, Erik, Viktor S, Gizem, David
