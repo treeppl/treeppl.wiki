@@ -1,3 +1,21 @@
+# 22/05/2025
+
+Participants: Erik, Jan, Gizem, David, Viktor P \
+Note-taker: Viktor P
+
+PRs
+- Tim&Viktor P: https://github.com/treeppl/treeppl.github.io/pull/16
+  - Was merged as an urgent PR
+  - Adopt Fredrik's changed formulation (Viktor will make new PR and merge it), then we like
+- Viktor P: https://github.com/treeppl/treeppl/pull/95
+  - More syntax discussion. Viktor P will present options to vote on for next meeting
+  
+Discussion:
+- Sync on documentation updates
+- Viktor P: https://github.com/treeppl/treeppl/issues/97
+  - We like the basic ideas, but will probably not adopt the more advanced versions
+  - Viktor will present options to vote on for next meeting
+
 # 15/05/2025
 
 Participants: Mariana, Fredrik, Emma, Erik, Viktor S, Gizem, Tim
