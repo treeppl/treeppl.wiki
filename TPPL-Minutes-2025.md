@@ -1,3 +1,14 @@
+# 5/06/2025
+
+Participants: David, Emma, Jan, Mariana, Gizem, Viktor P, and Viktor S
+Note-taker: Tim
+
+- Goto the issues and close next week the ones who are already solved
+- Syntax discussion : 
+  - Parametric polymorphism : Explicit
+  - Syntax of function type : function sapply[A,B](s : A[], f : Function(A) => B) => B [] {}
+  - Mandatory return type
+
 # 22/05/2025
 
 Participants: Erik, Jan, Gizem, David, Viktor P \
