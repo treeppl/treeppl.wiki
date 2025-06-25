@@ -3,10 +3,10 @@ Participants: David, Emma, Fredrik, Gizem, Mariana, Viktor P, Viktor S, Tim \
 Note-taker: Tim
 
 - PR Webpage 
-  - Website [PR](https://github.com/treeppl/treeppl.github.io/pull/19). Agree under conditions.
+  - https://github.com/treeppl/treeppl.github.io/pull/19 : Agree under conditions.
   - Adding models exemples
   - Inclusion of new implementation Clads2.
-- [PR](https://github.com/treeppl/treeppl/pull/102) on tree-inference
+- https://github.com/treeppl/treeppl/pull/102 : Agree.
 - TreePPL presentation 
 
 # 5/06/2025
