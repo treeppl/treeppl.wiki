@@ -1,6 +1,6 @@
 # 5/06/2025
 
-Participants: David, Emma, Jan, Mariana, Gizem, Viktor P, and Viktor S
+Participants: David, Emma, Jan, Mariana, Gizem, Viktor P, and Viktor S \
 Note-taker: Tim
 
 - Goto the issues and close next week the ones who are already solved
@@ -29,7 +29,7 @@ Discussion:
 
 # 15/05/2025
 
-Participants: Mariana, Fredrik, Emma, Erik, Viktor S, Gizem, Tim
+Participants: Mariana, Fredrik, Emma, Erik, Viktor S, Gizem, Tim \
 Note-taker: Tim
 
 - Erik's project.
@@ -39,7 +39,7 @@ Note-taker: Tim
 
 # 08/05/2025
 
-Participants: Mariana, Emma, Jan, Erik, Viktor S, Gizem, David
+Participants: Mariana, Emma, Jan, Erik, Viktor S, Gizem, David \
 Note-taker: Viktor P
 
 - We like the policy proposals from the documentation meeting
@@ -56,7 +56,7 @@ Note-taker: Viktor P
 
 Extra meeting regarding documentation.
 
-Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
+Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S \
 
 
 ## Policy
@@ -109,7 +109,7 @@ Participants: David, Fredrik, Emma, Mariana, Gizem, Viktor P, and Viktor S
 
 # 16/04/2025
 
-Participants : Erik, Fredrik, Mariana, Tim, Viktor P.
+Participants : Erik, Fredrik, Mariana, Tim, Viktor P. \
 Note taker : Tim
 
 - PR accepted - [#90](https://github.com/treeppl/treeppl/pull/90) [#91](https://github.com/treeppl/treeppl/pull/91)
@@ -119,7 +119,7 @@ Note taker : Tim
 
 # 10/04/2025
 
-Participants : David, Fredrik, Gizem, Tim, Viktor P., Viktor S.
+Participants : David, Fredrik, Gizem, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 - Discussion about the use of [tapestree](https://www.juliapackages.com/p/tapestree) in the Benchmark
@@ -130,7 +130,7 @@ Note taker : Tim
 
 # 03/04/2025
 
-Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S.
+Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 - Organization of TreePPL repository
@@ -142,7 +142,7 @@ Note taker : Tim
 
 # 27/03/2025
 
-Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P.
+Participants : David, Emma, Erik, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P. \
 Note taker : Tim
 
 - int2float in JSON (see discussion [#85](https://github.com/treeppl/treeppl/discussions/85))
@@ -153,7 +153,7 @@ Note taker : Tim
 
 # **13/03/2025**
 
-Participants : David, Erik, Gizem, Jan, Mariana, Tim, Viktor P.
+Participants : David, Erik, Gizem, Jan, Mariana, Tim, Viktor P. \
 Note taker : Tim
 
 - PR presentation (accepted)
@@ -166,7 +166,7 @@ Note taker : Tim
 
 # **06/03/2025**
 
-Participants : David, Emma, Erik, Gizem, Mariana, Tim, Viktor P., Viktor S.
+Participants : David, Emma, Erik, Gizem, Mariana, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 - PR presentation (accepted)
@@ -176,7 +176,7 @@ Note taker : Tim
 
 # **20/02/2025**
 
-Participants : David, Emma, Erik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S.
+Participants : David, Emma, Erik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 - Status update
@@ -186,7 +186,7 @@ Note taker : Tim
 
 # **13/02/2025**
 
-Participants : David, Emma, Erik, Gizem, Tim, Viktor P., Viktor S.
+Participants : David, Emma, Erik, Gizem, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 - Organization of the Minutes
@@ -197,7 +197,7 @@ Note taker : Tim
 
 # **06/02/2025**
 
-Participants : David, Erik, Gizem, Tim, Viktor P., Viktor S.
+Participants : David, Erik, Gizem, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 # Work prioritization proposal (see discussion [#79](https://github.com/treeppl/treeppl/discussions/79)):
@@ -223,7 +223,7 @@ Note taker : Tim
 
 # **28/01/2025**
 
-Participant : David, Emma, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S.
+Participant : David, Emma, Fredrik, Gizem, Jan, Mariana, Tim, Viktor P., Viktor S. \
 Note taker : Tim
 
 ## Coordination 
@@ -249,7 +249,7 @@ Next meeting : presentation of a work prioritization proposal and discussion abo
 
 # **16/01/2025**
 
-Participant : Fredrik, Gizem, Tim, Viktor P.
+Participant : Fredrik, Gizem, Tim, Viktor P. \
 Note taker : Tim
 
 - Report of Viktor P. work, see Viktor P. presentation (in coming).
