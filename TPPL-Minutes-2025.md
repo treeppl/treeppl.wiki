@@ -1,3 +1,11 @@
+# 26/06/2025
+Participants: David, Fredrik, Gizem, Mariana, Tim \
+Note-taker: Tim
+
+- Meeting Summer Break : 02 July - 07 august include
+- Update the web : installation manual for python and R package
+- Postmortem discussion (SMC and MCMC)
+
 # 19/06/2025
 Participants: David, Emma, Fredrik, Gizem, Mariana, Viktor P, Viktor S, Tim \
 Note-taker: Tim
