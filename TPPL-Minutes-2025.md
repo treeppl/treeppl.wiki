@@ -1,4 +1,4 @@
-# 26/06/2025
+# 14/08/2025
 Participants: David, Viktor P, Gizem, Emma \
 Note-taker: Emma
 
