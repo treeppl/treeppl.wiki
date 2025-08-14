@@ -1,4 +1,15 @@
 # 26/06/2025
+Participants: David, Viktor P, Gizem, Emma \
+Note-taker: Emma
+
+- Presentation of the new benchmarking suite by Viktor P. This will be a new repo, and updates from now on via PRs.  
+We like, and these are action points:
+  - We need to put together a list of model outputs from other tools to be used as baselines/comparison. 
+  - Need to go through more thoroughly how we compare (performance and accuracy).
+  - How can it be automated? Time-wise it should complete in around 1 day.
+- Turing.jl: see webpage [turinglang.org](https://turinglang.org/ ) and new [publication](https://doi.org/10.1145/3711897) out. Very relevant work. Gizem and Viktor P will look into and test.
+
+# 26/06/2025
 Participants: David, Fredrik, Gizem, Mariana, Tim \
 Note-taker: Tim
 
