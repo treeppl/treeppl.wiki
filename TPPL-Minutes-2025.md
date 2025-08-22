@@ -1,3 +1,20 @@
+# 21/08/2025
+Participants: Emma, Fredrik, Gizem, Mariana, Viktor P, Tim \
+Note-taker: Tim
+
+- Update to follow Miking change https://github.com/treeppl/treeppl/pull/105 => We like
+- Folders and data organization https://github.com/treeppl/treeppl/pull/104 => We like but
+  - Change to hostrep name 
+  - Add test to data name
+- Website discussion https://github.com/treeppl/treeppl.github.io/pull/20 => We like but
+  - Reorganize contributor section
+  - Add the result of --help in inference method
+  - Change Cheat sheat to language overview
+- Next PR for the website 
+  - Changing Python and R Env emplacement
+- Moving meeting date => Research new date
+- TreePPL workshop in End of January
+
 # 14/08/2025
 Participants: David, Viktor P, Gizem, Emma \
 Note-taker: Emma
