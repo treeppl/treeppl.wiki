@@ -9,7 +9,7 @@ Note-taker: Tim
   - Use MIT license for TreePPL
 - Erik's PR : https://github.com/treeppl/treeppl/pull/107 : We like
 - **Moving the TreePPL meeting to Wednesday at 11h**
-- TreePPL paper before the end of the year
+- Try to push TreePPL's paper before the end of the year
 - Language design proposals :
   - Extracting data from if : https://github.com/treeppl/treeppl/issues/96
     - Let x = if {...} ;
