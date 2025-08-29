@@ -1,3 +1,23 @@
+# 28/08/2025
+
+Participants: Emma, David, Fredrik, Gizem, Mariana, Viktor P, Tim \
+Note-taker: Tim
+
+- PR & Website discussion https://github.com/treeppl/treeppl.github.io/pull/21 : We like
+  - Remove the references to the compiler
+  - Reorganize R & Python section
+  - Use MIT license for TreePPL
+- Erik's PR : https://github.com/treeppl/treeppl/pull/107 : We like
+- **Moving the TreePPL meeting to Wednesday at 11h**
+- TreePPL paper before the end of the year
+- Language design proposals :
+  - Extracting data from if : https://github.com/treeppl/treeppl/issues/96
+    - Let x = if {...} ;
+  - Explicit partial application : https://github.com/treeppl/treeppl/issues/97
+    - Just for function
+  - Custom distribution : https://github.com/treeppl/treeppl/issues/100
+    - Have a custom type
+
 # 21/08/2025
 Participants: Emma, Fredrik, Gizem, Mariana, Viktor P, Tim \
 Note-taker: Tim
