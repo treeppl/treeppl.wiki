@@ -1,3 +1,13 @@
+# 03/09/2025
+
+Participants: Emma, Fredrik, Gizem, Jan, Mariana, Viktor P, Tim \
+Note-taker: Tim
+
+- Review PR Partial application : https://github.com/treeppl/treeppl/pull/108 => We like
+- Discussion about break in if statement
+- Review PR Dist class : https://github.com/treeppl/treeppl/pull/109 => We like
+- Minor issues with GitHub checks
+
 # 28/08/2025
 
 Participants: Emma, David, Fredrik, Gizem, Mariana, Viktor P, Tim \
