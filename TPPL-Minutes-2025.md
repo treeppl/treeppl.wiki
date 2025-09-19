@@ -4,8 +4,7 @@ Participants: Emma, Jan, Mariana, Viktor P, Viktor S, Tim \
 Note-taker: Tim
 
 - If statement, see https://github.com/treeppl/treeppl/issues/96#issuecomment-3302561433.
-- [PR 107](https://github.com/treeppl/treeppl/pull/107)
-  - we like modulo remove the range function if it's a duplication.
+- [PR 107](https://github.com/treeppl/treeppl/pull/107) we like modulo remove the range function if it's a duplication.
 - [PR 103](https://github.com/treeppl/treeppl/pull/103) need to be compare with others ClaDS implementation before merging.
 - Presentation : First version of Custom Distribution and Benchmark graphics.
 
