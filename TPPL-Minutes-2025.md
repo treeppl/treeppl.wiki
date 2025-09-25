@@ -1,3 +1,10 @@
+# 25/09/2025
+
+Participants: David, Gizem, Viktor P, Tim \
+Note-taker: Tim
+
+- If statement discussion, see https://github.com/treeppl/treeppl/issues/96#issuecomment-3302561433
+
 # 17/09/2025
 
 Participants: Emma, Jan, Mariana, Viktor P, Viktor S, Tim \
