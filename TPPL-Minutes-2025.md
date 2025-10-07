@@ -1,3 +1,15 @@
+# 01/10/2025
+Participants: David, Fredrik, Gizem, Mariana, Viktor P, Viktor S, Tim \
+Note-taker: Tim
+
+- TreePPL retreat date
+  - [Tovetorp](https://www.su.se/tovetorp-research-station/) Dec 16th in the morning and leaving Dec 18th around lunch
+- TreePPL organization architecture => We agree (maybe we want to flag incompatibility with miking at TreePPL level)
+- Language design (if semantics) => Single assignment design \
+`var x : Real` \
+`[...]` \
+`set x = 1;`
+
 # 25/09/2025
 
 Participants: David, Gizem, Viktor P, Tim \
