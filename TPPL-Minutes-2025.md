@@ -1,3 +1,13 @@
+# 08/10/2025
+Participants: David, Fredrik, Gizem, Viktor P, Viktor S, Emma, Jan, Mariana \
+Note-taker: Viktor P
+
+- Emma: https://github.com/treeppl/treeppl/pull/114
+  - We like
+  - We will want to update this to not have a fixed alpha when we get discretized gamma distribution in TreePPL
+- TreePPL release paper timeline discussion
+
+
 # 01/10/2025
 Participants: David, Fredrik, Gizem, Mariana, Viktor P, Viktor S, Tim \
 Note-taker: Tim
