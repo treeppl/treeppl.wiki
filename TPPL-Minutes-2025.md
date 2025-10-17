@@ -1,3 +1,14 @@
+# 15/10/2025
+Participants: Emma, Erik, Fredrik, Gizem, Mariana, Viktor P, Tim  \
+Note-taker: Tim
+
+- Erik : https://github.com/treeppl/treeppl/pull/116
+  - Pigeons support in MCMC lightweight => we like
+  - We want to put a constraint : `--pigeon-no-global` need `--pigeons` options 
+- Interaction between Julia (Pigeons) and TreePPL
+- Website : we lift distribution and inference method to upper level
+- Agree to pull CLADS modifications after modification
+
 # 08/10/2025
 Participants: David, Fredrik, Gizem, Viktor P, Viktor S, Emma, Jan, Mariana \
 Note-taker: Viktor P
