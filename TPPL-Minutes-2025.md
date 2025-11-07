@@ -1,3 +1,23 @@
+# 05/11/2025
+Participants: David, Emma, Erik, Gizem, Jan, Mariana, Stenio, Tim, Viktor S, Viktor P  \
+Note-taker: Tim
+
+- From miking side : https://github.com/treeppl/treeppl/pull/117 and https://github.com/treeppl/treeppl/pull/118 => We like
+- treeppl-python update on doc and tests : https://github.com/treeppl/treeppl-python/pull/10
+  - Installation instructions in getting started 
+  - Direct link to the download the latest version
+  - Move everything to treeppl.org
+  - Test => we like
+- Support geometric distribution : https://github.com/treeppl/treeppl/pull/120 => We like
+- Questions about "score" as a name for pdf in TreePPL
+  - Discussion for later
+- Support for real2int manipulations : https://github.com/treeppl/treeppl/pull/121
+  - Merge after closed review
+- Temporary remove CLADS from the test suite : https://github.com/treeppl/treeppl/pull/119 => We like
+  - Review of APF implementation
+- Discussion about the TreePPL paper
+- Miking workshop date
+
 # 15/10/2025
 Participants: Emma, Erik, Fredrik, Gizem, Mariana, Viktor P, Tim  \
 Note-taker: Tim
