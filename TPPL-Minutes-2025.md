@@ -1,3 +1,20 @@
+# 12/11/2025
+Participants: David, Gizem, Stenio, Tim, Viktor P  \
+Note-taker: Tim
+
+- Reviewing process
+  - Moving the technical part in the Supplementary Material
+  - Hiding weight under function (like killParticule() instead of weight 0.)
+- APF questions => Report to next week
+- Make a new version of the package 
+- Review of the PR still in pending
+   - Ready to merge 114, 116 to 121
+  - 112 : Add Contributor file and change the Licence to Contributor team
+  - 113 : Need more thinking about set in a for loop
+  - 103 : Merge conflict need to be resolved
+- Website PR https://github.com/treeppl/treeppl.github.io/pull/25 => We like
+- Writing a procedure to update the packaging (see https://github.com/treeppl/treeppl/wiki/Release-checklist)
+
 # 05/11/2025
 Participants: David, Emma, Erik, Gizem, Jan, Mariana, Stenio, Tim, Viktor S, Viktor P  \
 Note-taker: Tim
