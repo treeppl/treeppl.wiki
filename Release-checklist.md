@@ -11,7 +11,7 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
       2. Use `v<version>` as the naming scheme.
 3. Update and release [`treeppl-python`](https://github.com/treeppl/treeppl-python).
    1. Update the version number in `misc/packaging/treeppl-python.nix`.
-   2. Update the locked versions of dependencies by running `nix flake update --flake ./misc/packaging miking miking-dppl treeppl`.
+   2. Update the locked versions of dependencies by running `nix flake update --flake ./misc/packaging treeppl`.
    3. Create a commit.
    4. Build the wheels by running `nix build ./misc/packaging#treeppl-python` on linux and mac.
    5. Push the commit to GitHub.
