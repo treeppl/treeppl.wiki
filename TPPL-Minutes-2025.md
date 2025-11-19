@@ -1,3 +1,18 @@
+# 19/11/2025
+Participants: David, Gizem, Stenio, Viktor P, Viktor S, Fredrik, Mariana, Emma, Jan
+Note-taker: Viktor P
+
+- We went through the review summary, discussing points along the way
+  - Many things are already in motion
+  - Fredrik will go through the paper and the review and suggests a new structure for the paper (likely very similar to the current), then run it by Viktor S and Jan
+- APF discussion
+- Tim: https://github.com/treeppl/treeppl/pull/125
+  - Viktor P will look a bit more in detail, then we like
+- Erik: https://github.com/treeppl/treeppl/pull/123
+  - We like
+- Discussion on renaming from "score"
+  - We want to do it, but we did not have time to reach a decision on what the new name(s) should be.
+
 # 12/11/2025
 Participants: David, Gizem, Stenio, Tim, Viktor P  \
 Note-taker: Tim
