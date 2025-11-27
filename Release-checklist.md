@@ -6,6 +6,7 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
    3. Create a commit, push it to GitHub.
 2. Run the [benchmarking suite](https://github.com/treeppl/tppl-benchmark-suite/)
    1. Collect the data via `collect/run.fish <version>.zip --config-file collect/config.fish`
+      * Run on Mac minis at KTH (intel linux and mac, and arm mac)
    2. Create a [new release](https://github.com/treeppl/tppl-benchmark-suite/releases/new)
       1. Upload `<version>.zip`.
       2. Use `v<version>` as the naming scheme.
@@ -13,7 +14,7 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
    1. Update the version number in `misc/packaging/treeppl-python.nix`.
    2. Update the locked versions of dependencies by running `nix flake update --flake ./misc/packaging treeppl`.
    3. Create a commit.
-   4. Build the wheels by running `nix build ./misc/packaging#treeppl-python` on linux and mac.
+   4. Build the wheels by running `nix build ./misc/packaging#treeppl-python` on intel linux and mac, and arm mac.
    5. Push the commit to GitHub.
    6. Create a [new release](https://github.com/treeppl/treeppl-python/releases/new)
       1. Upload the built wheels.
