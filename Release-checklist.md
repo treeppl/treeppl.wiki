@@ -3,7 +3,12 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
 1. Update the `treeppl` repo version.
    1. Increment the version number in `misc/packaging/treeppl-unwrapped.nix` appropriately.
    2. Update locked versions of dependencies by running `nix flake update --flake ./misc/packaging miking miking-dppl`.
-   3. Create a commit, push it to GitHub.
+   3. Create a commit.
+   4. Build the self-contained `.tar.gz` packages by running `nix build ./misc/packaging#tpplc-tmp-tar-gz` on intel linux and mac, and arm mac.
+   5. Push the commit to GitHub.
+   6. Create a [new release](https://github.com/treeppl/treeppl/releases/new)
+      1. Upload the built `.tar.gz` packages.
+      2. Use `v<version>` as the naming scheme.
 2. Run the [benchmarking suite](https://github.com/treeppl/tppl-benchmark-suite/)
    1. Collect the data via `collect/run.fish <version>.zip --config-file collect/config.fish`
       * Run on Mac minis at KTH (intel linux and mac, and arm mac)
