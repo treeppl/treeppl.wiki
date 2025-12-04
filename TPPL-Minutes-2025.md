@@ -1,5 +1,24 @@
+# 03/126/2025
+Participants: Emma, Fredrik, Gizem, Mariana, Stenio, Tim, Viktor P  \ \
+Note-taker: Tim
+
+- Papers related discussions
+  - Update for Fredrik
+  - Going through the reviewer comment  
+
+# 26/11/2025
+Participants: David, Gizem, Mariana, Stenio, Viktor S \
+Note-taker: Tim
+
+- Release procedure
+  - Changing the building for Nix
+  - Release-checklist on wiki
+  - Keep benchmark data on both mac and linux
+- Meeting logistics
+- Update about the graph transformation
+
 # 19/11/2025
-Participants: David, Gizem, Stenio, Viktor P, Viktor S, Fredrik, Mariana, Emma, Jan
+Participants: David, Gizem, Stenio, Viktor P, Viktor S, Fredrik, Mariana, Emma, Jan \
 Note-taker: Viktor P
 
 - We went through the review summary, discussing points along the way
