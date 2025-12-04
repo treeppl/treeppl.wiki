@@ -1,4 +1,4 @@
-# 03/126/2025
+# 03/12/2025
 Participants: Emma, Fredrik, Gizem, Mariana, Stenio, Tim, Viktor P  \ \
 Note-taker: Tim
 
