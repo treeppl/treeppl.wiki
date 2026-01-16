@@ -1,3 +1,11 @@
+# 03/12/2025
+Participants: Emma, Fredrik, Gizem, Mariana, Stenio, Tim, Viktor P  \\
+Note-taker: Tim
+
+- Papers related discussions
+  - Update for Fredrik
+  - Going through the reviewer comment
+
 # 26/11/2025
 Participants: David, Gizem, Mariana, Stenio, Viktor S \
 Note-taker: Tim
