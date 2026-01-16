@@ -22,6 +22,7 @@ Note-taker: Tim/Viktor P.
     - [PR 24](https://github.com/treeppl/treeppl-python/pull/2) Closed, no longer relevant
     - [PR 24](https://github.com/treeppl/treeppl-python/pull/8) Closed, no longer relevant
   - treepplr
-    - [PR 24](https://github.com/treeppl/treepplr/pull/6) Spurious `}` should be removed- Then we like
+    - [PR 24](https://github.com/treeppl/treepplr/pull/6) Spurious `}` should be removed
+      - Then we like
 - TreePPL paper :
     - Fredrik TODO list guide for the paper
