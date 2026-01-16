@@ -1,5 +1,5 @@
 # 14/01/2026
-Participants: Emma, Erik, Fredrik, Jan, Mariana, Stenio, Tim, Viktor P.  \\
+Participants: Emma, Erik, Fredrik, Jan, Mariana, Stenio, Tim, Viktor P.\
 Note-taker: Tim/Viktor P.
 
 - Modifing meeting timing : Thursday afternoon 14h-15h.
@@ -25,4 +25,4 @@ Note-taker: Tim/Viktor P.
     - [PR 24](https://github.com/treeppl/treepplr/pull/6) Spurious `}` should be removed
       - Then we like
 - TreePPL paper :
-    - Fredrik TODO list guide for the paper
+    - Fredrik TODO list as guide for the paper
