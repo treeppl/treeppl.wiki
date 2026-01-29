@@ -1,3 +1,63 @@
+# 29/01/2026
+Participants: Emma, Erik, Jan, Mariana, Stenio, Tim, Viktor P.\
+Note-taker: Tim/AI.
+
+### AI Recording and Data Storage Decision
+- Team agreed to continue using AI recording/transcription for meetings
+
+- PR
+  - TreePPL
+    - [PR 112](https://github.com/treeppl/treeppl/pull/112) License Updates : 
+      - Current PR will remove GitHub address and update year before merging
+      - Agree to merge
+    - [PR 113](https://github.com/treeppl/treeppl/pull/113) If Improvements :
+      - Test cleanup needed for removed "when" functionality
+      - Agree to merge
+    - [PR 134](https://github.com/treeppl/treeppl/pull/134) MCMC Printing Bug Fix :
+      - Agree to merge
+    - [PR 135](https://github.com/treeppl/treeppl/pull/135) Flags Renaming and Restructuring :
+      - Will break Pigeons 
+      - Waiting until next week
+  - treeppl-python
+    - [PR 14](https://github.com/treeppl/treeppl-python/pull/14) Python 3.14 changed tar : 
+      - Agree to merge
+    - [PR 15](https://github.com/treeppl/treeppl-python/pull/15) Resample flag default :
+      - Agree to merge
+    - [PR 16](https://github.com/treeppl/treeppl-python/pull/16) Tpplc control : 
+      - Agree to merge
+  - WebSite
+    - [PR 38](https://github.com/treeppl/treeppl.github.io/pull/38)  Distributions page : 
+      - Agree to merge
+    - [PR 39](https://github.com/treeppl/treeppl.github.io/pull/39) Model library restructuring :
+      - Discussion about removing preamble from READMEs since script can add it during copy
+      - Auto generate the index.md file
+      - Agree to merge
+
+# 21/01/2026
+Participants:  Emma, Erik, Fredrik, Mariana, Stenio, Tim, Viktor P.\
+Note-taker: Tim/AI.
+- PR
+  - TreePPL
+    - [PR 112](https://github.com/treeppl/treeppl/pull/112) Licence Update : Check with sciLife about proper contributor listing format check with David for additional review
+    - [PR 111](https://github.com/treeppl/treeppl/pull/111) GitHub Actions and Testing Infrastructure : PR approved and ready to merge
+  - WebSite
+    - [PR 28](https://github.com/treeppl/treeppl.github.io/pull/28) Pigeons Tutorial : Need to be test by Tim then merge
+    - [PR 36](https://github.com/treeppl/treeppl.github.io/pull/36) Documentation Restructuring : PR approved and ready to merge
+    - [PR 37](https://github.com/treeppl/treeppl.github.io/pull/37) Mac Installation Instructions : 
+      - Instructions as to specify safer direct path for symbolic link removal instead of using `which` commane
+      - Removed `-y` flag from opam initiation as it causes problems on Mac
+      - PR approved then merge
+    - [PR 35](https://github.com/treeppl/treeppl.github.io/pull/35) Troubleshooting Page : 
+      - PR approved and ready to merge
+    - [PR 33](https://github.com/treeppl/treeppl.github.io/pull/33) Language Reference Edits : 
+      - PR approved and ready to merge
+- R and Python Package Discussion
+  - Installation Process
+  - R Package Development
+  - Compiler Help Integration
+  - Mac Signing Issue
+- Planning and Next Steps
+
 # 14/01/2026
 Participants: Emma, Erik, Fredrik, Jan, Mariana, Stenio, Tim, Viktor P.\
 Note-taker: Tim/Viktor P.
