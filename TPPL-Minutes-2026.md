@@ -1,3 +1,12 @@
+# 12/02/2026
+Participants: Erik, Fredrik, Jan, Stenio, Tim, Viktor P., Viktor S.\
+Note-taker: Tim.
+
+- Owl doesn't seems to compile on Mac
+- Data augmentation algorithm
+  - need a inference interface in TreePPL at the end
+- [Design discussion](https://github.com/treeppl/treeppl/discussions/131)
+
 # 05/02/2026
 Participants: Emma, Erik, Fredrik, Mariana, Tim, Viktor P.\
 Note-taker: Tim.
