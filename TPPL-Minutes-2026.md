@@ -1,5 +1,28 @@
+# 05/02/2026
+Participants: Emma, Erik, Fredrik, Mariana, Tim, Viktor P.\
+Note-taker: Tim.
+
+- PR 
+  - TreePPL
+    - [PR 136](https://github.com/treeppl/treeppl/pull/136) Add infer time : 
+      - Need to print on std error channel
+      - Change the output name
+      - Agree to merge
+  - treepplr
+    - [PR 8](https://github.com/treeppl/treepplr/pull/8) Restructuring of the package : 
+      - Pass the test
+      - Merge
+  - Website
+    - [PR 39](https://github.com/treeppl/treeppl.github.io/pull/39) Add checks for broken links : 
+      - Agree to merge
+    - [PR 40](https://github.com/treeppl/treeppl.github.io/pull/40) Model documentation :
+      - Waiting for changes to be implement 
+    - [PR 41](https://github.com/treeppl/treeppl.github.io/pull/41) Update R interface page : 
+      - Base on trepplr PR 8
+      - Agree to merge when PR 8 merge
+
 # 29/01/2026
-Participants: Emma, Erik, Jan, Mariana, Stenio, Tim, Viktor P.\
+Participants: Emma, Erik, Fredrik, Jan, Mariana, Stenio, Tim, Viktor P.\
 Note-taker: Tim/AI.
 
 ### AI Recording and Data Storage Decision
