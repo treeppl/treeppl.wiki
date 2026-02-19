@@ -1,3 +1,19 @@
+# 19/02/2026
+Participants: Emma, Erik, Fredrik, Tim, Viktor P.\
+Note-taker: Tim.
+
+- PR
+  - TreePPL website
+    - [PR 42 :)](https://github.com/treeppl/treeppl.github.io/pull/42) Add changelog :
+      - Will be use to publicize all the new feature/bug remove relevant for TreePPL users (CorePPL and Miking include)
+      - need to be manually update at each relevant PR
+      - Agree to merge after English corrections
+- [PR 135](https://github.com/treeppl/treeppl/pull/135) Update flag (discussion):
+  - wait for [Miking-dppl PR](https://github.com/miking-lang/miking-dppl/pull/223) and TreePPL equivalent PR to be merge
+- Check and update TODOlist for the paper
+- Static and dynamic options
+  - impact on diversification models ?
+
 # 12/02/2026
 Participants: Erik, Fredrik, Jan, Stenio, Tim, Viktor P., Viktor S.\
 Note-taker: Tim.
