@@ -27,3 +27,4 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
    7. Update links to the current version of the wheels and version numbers on [the treeppl webpage](https://github.com/treeppl/treeppl.github.io).
 4. Update and release [`treepplr`](https://github.com/treeppl/treepplr).
    1. TODO
+5. Update the changelog on the website (change the `Unreleased` heading to the new version, then create a new `Unreleased` heading with the same subheadings, but empty).
