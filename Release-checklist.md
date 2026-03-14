@@ -15,7 +15,8 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
    2. Create a [new release](https://github.com/treeppl/tppl-benchmark-suite/releases/new)
       1. Upload `<version>.zip`.
       2. Use `v<version>` as the naming scheme.
-3. Update and release [`treeppl-python`](https://github.com/treeppl/treeppl-python).
+3. Update the changelog on the website (change the `Unreleased` heading to the new version, then create a new `Unreleased` heading with the same subheadings, but empty).
+4. Update and release [`treeppl-python`](https://github.com/treeppl/treeppl-python).
    1. Update the version number in `misc/packaging/treeppl-python.nix`.
    2. Update the locked versions of dependencies by running `nix flake update --flake ./misc/packaging treeppl`.
    3. Create a commit.
@@ -24,7 +25,7 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
    6. Create a [new release](https://github.com/treeppl/treeppl-python/releases/new)
       1. Upload the built wheels.
       2. Use `v<version>` as the naming scheme.
+      3. Add the changelog for the new version from the website.
    7. Update links to the current version of the wheels and version numbers on [the treeppl webpage](https://github.com/treeppl/treeppl.github.io).
-4. Update and release [`treepplr`](https://github.com/treeppl/treepplr).
+5. Update and release [`treepplr`](https://github.com/treeppl/treepplr).
    1. TODO
-5. Update the changelog on the website (change the `Unreleased` heading to the new version, then create a new `Unreleased` heading with the same subheadings, but empty).
