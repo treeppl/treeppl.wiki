@@ -1,3 +1,25 @@
+#12/03/2026
+Participants: Emma, Erik, Fredrik, Marianna, Tim, Viktor P.\
+Note-taker: Tim & IA
+
+- PR 
+  - TrePPL
+   - PR 142, 143 => Agree to merge
+- Öland Meeting Organisation
+- Project Status Updates
+- Upcoming visitor
+
+# 26/02/2026
+Note-taker: IA
+
+- treeppl-python & treepplr
+  - Package API Design and Format
+  - Compilation vs Runtime Parameters
+  - Data Type Handling and Serialization
+  - Convergence Diagnostics
+  - Testing and Model Support
+- Workshop Timeline
+
 # 19/02/2026
 Participants: Emma, Erik, Fredrik, Tim, Viktor P.\
 Note-taker: Tim.
@@ -8,8 +30,8 @@ Note-taker: Tim.
       - Will be use to publicize all the new feature/bug remove relevant for TreePPL users (CorePPL and Miking include)
       - need to be manually update at each relevant PR
       - Agree to merge after English corrections
-- [PR 135](https://github.com/treeppl/treeppl/pull/135) Update flag (discussion):
-  - wait for [Miking-dppl PR](https://github.com/miking-lang/miking-dppl/pull/223) and TreePPL equivalent PR to be merge
+  - [PR 135](https://github.com/treeppl/treeppl/pull/135) Update flag (discussion):
+    - wait for [Miking-dppl PR](https://github.com/miking-lang/miking-dppl/pull/223) and TreePPL equivalent PR to be merge
 - Check and update TODOlist for the paper
 - Static and dynamic options
   - impact on diversification models ?
