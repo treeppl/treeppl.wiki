@@ -1,3 +1,32 @@
+# 26/03/2026
+Participants: Emma, Fredrik, Jan, Stenio, Tim, Viktor P.
+
+PR 
+  - TreePPL website
+    - [PR 46](https://github.com/treeppl/treeppl.github.io/pull/46) New front page :
+      - Agree to merge
+    - [PR 47](https://github.com/treeppl/treeppl.github.io/pull/47) Changelog update :
+      - Resolve merging conflict,
+      - Move the line "Add to math" to Added
+      - Agree to merge
+  - TreePPL
+    - [PR 138](https://github.com/treeppl/treeppl/pull/138) New Models :
+      - Change have been made 
+      - Import `src/math.tppl` on qt model to pass the test
+      - Test again
+      - Agree to merge if test succed
+    - [PR 144](https://github.com/treeppl/treeppl/pull/144) Readme for host-rep :
+      - Agree to merge if Marianna agree
+  - treeppl-python
+    - [PR 18](https://github.com/treeppl/treeppl-python/pull/18) New Interface
+    - Agree to merge
+
+TODO 
+  - Change the highlight management on the website
+  - Clean the lib on TreePPL base on the recent change of corePPL
+
+Discussion about the rework of TreePPL flags
+
 #12/03/2026
 Participants: Emma, Erik, Fredrik, Marianna, Tim, Viktor P.\
 Note-taker: Tim & IA
