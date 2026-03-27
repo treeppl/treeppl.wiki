@@ -28,7 +28,7 @@ TODO
 Discussion about the rework of TreePPL flags
 
 # 12/03/2026
-Participants: Emma, Erik, Fredrik, Marianna, Tim, Viktor P.\
+Participants: Emma, Erik, Fredrik, Mariana, Tim, Viktor P.\
 Note-taker: Tim & IA
 
 - PR 
