@@ -1,3 +1,14 @@
+# 02/04/2026
+Participants: David, Stenio, Tim, Viktor P.
+
+- Call for the next meeting cancellation
+PR 
+  - treepplr
+    - [PR 9](https://github.com/treeppl/treepplr/pull/9) : New architecture
+      - we like
+    - [PR 10](https://github.com/treeppl/treepplr/pull/10) : New tutorial
+      - we like
+
 # 26/03/2026
 Participants: Emma, Fredrik, Jan, Stenio, Tim, Viktor P.
 
