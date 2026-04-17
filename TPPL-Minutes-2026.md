@@ -1,3 +1,22 @@
+# 16/04/2026
+Participants: Emma, Stenio, Tim, Viktor P.
+
+PR
+  - TreePPL 
+    - [PR 147](https://github.com/treeppl/treeppl/pull/147) Augmented-data :
+      - check the name 
+      - we like
+    - [PR 135](https://github.com/treeppl/treeppl/pull/135) Flag update :
+      - we like
+    - [PR 146](https://github.com/treeppl/treeppl/pull/146) Test spec :
+      - have a test tools
+      - direct live test
+      - can test a specific file
+      - can construct a test framework
+      - we like
+    - [PR 138](https://github.com/treeppl/treeppl/pull/138) Standard library discussion :
+      - See [conversation](https://github.com/treeppl/treeppl/discussions/148)
+
 # 02/04/2026
 Participants: David, Stenio, Tim, Viktor P.
 
