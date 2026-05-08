@@ -1,13 +1,13 @@
 # 07/05/2026
-Participants: David, Emma, Fredrik, Jan, Tim, Viktor P.
+Participants: David, Emma, Fredrik, Jan, Tim, Viktor P.\
+Note-taker : Tim
 
 PR
   - TreePPL
     - [PR 150](https://github.com/treeppl/treeppl/pull/150) : Test-suite
       - we like
 
-Paper update
-
+Paper update\
 Library discussion
 
 # 16/04/2026
