@@ -4,8 +4,10 @@ Participants: David, Emma, Fredrik, Jan, Tim, Viktor P.
 PR
   - TreePPL
     - [PR 150](https://github.com/treeppl/treeppl/pull/150) : Test-suite
-      -> we like
+      - we like
+
 Paper update
+
 Library discussion
 
 # 16/04/2026
