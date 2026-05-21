@@ -4,7 +4,7 @@ Note-taker : Tim
 
 PR
   - TreePPL
-    - [PR 150](https://github.com/treeppl/treeppl/pull/151) : Correction data-augmentation
+    - [PR 151](https://github.com/treeppl/treeppl/pull/151) : Correction data-augmentation
       - TODO : Add on the changelog
       - we like
 
