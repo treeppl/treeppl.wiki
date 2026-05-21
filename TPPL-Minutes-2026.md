@@ -1,3 +1,17 @@
+# 21/05/2026
+Participants: Emma, Stenio, Tim, Viktor P.\
+Note-taker : Tim
+
+PR
+  - TreePPL
+    - [PR 150](https://github.com/treeppl/treeppl/pull/151) : Correction data-augmentation
+      - TODO : Add on the changelog
+      - we like
+
+Emma update (see Slack message)\
+Library update\
+treepplr new arch update\
+
 # 07/05/2026
 Participants: David, Emma, Fredrik, Jan, Tim, Viktor P.\
 Note-taker : Tim
@@ -8,7 +22,7 @@ PR
       - we like
 
 Paper update\
-Library discussion
+Library discussion\
 
 # 16/04/2026
 Participants: Emma, Stenio, Tim, Viktor P.
