@@ -10,7 +10,7 @@ PR
 
 Emma update (see Slack message)\
 Library update\
-treepplr new arch update\
+treepplr new arch update
 
 # 07/05/2026
 Participants: David, Emma, Fredrik, Jan, Tim, Viktor P.\
@@ -22,7 +22,7 @@ PR
       - we like
 
 Paper update\
-Library discussion\
+Library discussion
 
 # 16/04/2026
 Participants: Emma, Stenio, Tim, Viktor P.
