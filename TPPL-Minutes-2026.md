@@ -1,3 +1,18 @@
+# 28/05/2026
+Participants: David, Marianna, Stenio, Tim, Viktor P.\
+
+PR
+  - TreePPL
+    - [PR 152](https://github.com/treeppl/treeppl/pull/152) : Correction test-suite
+      - we like
+    - [PR 153](https://github.com/treeppl/treeppl/pull/153) : Restructuring stdlib
+      - change on distribution : change captureObserve for pdf/pmf 
+      - question about Message
+        - keep it until it break
+      - then we like
+
+Treeppl paper 
+
 # 21/05/2026
 Participants: Emma, Stenio, Tim, Viktor P.\
 Note-taker : Tim
