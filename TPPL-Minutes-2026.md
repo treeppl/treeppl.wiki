@@ -1,3 +1,17 @@
+# 04/06/2026
+Participants: Mariana, Stenio, Viktor P.
+
+PRs
+- TreePPL
+  - Update to [PR 153](https://github.com/treeppl/treeppl/pull/153), split out tree changes to a new PR
+  - [PR 154](https://github.com/treeppl/treeppl/pull/154)
+    - we like
+  - [PR 155](https://github.com/treeppl/treeppl/pull/155)
+    - we like
+- TreePPL Python
+  - [PR 21](https://github.com/treeppl/treeppl-python/pull/21)
+  
+
 # 28/05/2026
 Participants: David, Marianna, Stenio, Tim, Viktor P.\
 
