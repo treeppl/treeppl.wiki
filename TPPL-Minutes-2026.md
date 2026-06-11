@@ -1,3 +1,19 @@
+# 11/06/2026
+Participants: David, Fredrik, Marianna, Stenio, Tim, Viktor P.
+
+- Paper review for the release
+  - Publication push to September
+- Slack Storage policy
+  - We stay until we can't
+- PR
+  - TreePPL
+    - [PR 157](https://github.com/treeppl/treeppl/pull/157) : Pigeons testing
+      - Add script to test the Pigeons flags
+      - We like
+    - [PR 158](https://github.com/treeppl/treeppl/pull/158) : Use external log gamma
+      - We like
+Meetings are paused until second half of August.
+
 # 04/06/2026
 Participants: Mariana, Stenio, Viktor P.
 
