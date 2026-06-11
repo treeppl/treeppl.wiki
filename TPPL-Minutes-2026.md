@@ -1,5 +1,5 @@
 # 11/06/2026
-Participants: David, Fredrik, Marianna, Stenio, Tim, Viktor P.
+Participants: David, Fredrik, Marianna, Stenio, Tim, Viktor P.\
 Note-taker : Tim
 
 - Paper review for the release
