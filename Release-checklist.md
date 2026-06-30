@@ -16,7 +16,7 @@ This page is a semi-informal checklist of the tasks to complete to cut a release
       1. Upload `<version>.zip`.
       2. Use `v<version>` as the naming scheme.
 3. Update the changelog on the website (change the `Unreleased` heading to the new version, then create a new `Unreleased` heading with the same subheadings, but empty).
-  * Use the `check-changelog.fish` script in the website repository to collect and list unmentioned PRs.
+   * Use the `check-changelog.fish` script in the website repository to collect and list unmentioned PRs.
 4. Update and release [`treeppl-python`](https://github.com/treeppl/treeppl-python).
    1. Update the version number in `misc/packaging/treeppl-python.nix`.
    2. Update the locked versions of dependencies by running `nix flake update --flake ./misc/packaging treeppl`.
