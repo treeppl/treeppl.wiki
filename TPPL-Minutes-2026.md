@@ -2,6 +2,40 @@
 Participants: David, Fredrik, Marianna, Stenio, Tim, Viktor P.\
 Note-taker : Tim
 
+- PR
+  - TreePPL
+    - [PR 166](https://github.com/treeppl/treeppl/pull/166) : Better error message
+      - We like
+    - [PR 162](https://github.com/treeppl/treeppl/pull/162) : Proper uses of TmOpaque
+      - We like
+    - [PR 163](https://github.com/treeppl/treeppl/pull/163)/[PR 245](https://github.com/miking-lang/miking-dppl/pull/245) : Apf iterations control
+      - Include a warning output
+      - treepplr, treeppl-python need to be update to calculate the bias rate
+      - We like
+    - [PR 167](https://github.com/treeppl/treeppl/pull/167) : Make the pigeons test less precise
+      - We like
+    - [PR 165](https://github.com/treeppl/treeppl/pull/165) : Add --version flag
+      - We like
+    - [PR 156](https://github.com/treeppl/treeppl/pull/156) : New host repertoire version
+      - Wait proper presentation
+  - Treepplr
+    - [PR 29](https://github.com/treeppl/treepplr/pull/29) : Test suite env
+      - Agree
+    - [PR 13](https://github.com/treeppl/treepplr/pull/13) : Threading
+      - Need to update the parsing
+  - Website
+    - [PR 40](https://github.com/treeppl/treeppl.github.io/pull/40) : Model documentation
+      - Is GitHub action does the right things ?
+      - Agree
+    - [PR 59](https://github.com/treeppl/treeppl.github.io/pull/59) : Generate reference documentation
+      - Agree
+- Paper push next week
+- Discussion about versioning system
+
+# 11/06/2026
+Participants: David, Fredrik, Marianna, Stenio, Tim, Viktor P.\
+Note-taker : Tim
+
 - Paper review for the release
   - Publication push to September
 - Slack Storage policy
