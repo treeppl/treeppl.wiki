@@ -1,3 +1,23 @@
+# 03/09/26
+Participants: Fredrik, Mariana, Stenio, Tim, Viktor P., Erik
+Note-taker: Viktor P.
+
+## PRs
+
+- Stenio: https://github.com/treeppl/treepplr/pull/30
+  - Needs a rebase or other form of merge conflict resolution
+  - Then we like
+- Stenio: https://github.com/treeppl/treepplr/pull/31
+  - When outputting multiple `.json` files, put the number before the extension
+  - Then we like
+  - There are more things to solve about parsing data from tpplc to r, but this is a step in the right direction
+
+## Discussion
+
+There are likely a number of functions and types used in our models that could probably benefit from being in the standard library and more generally available.
+
+Paper updates, remaining examples seem to be coming along.
+
 # 11/06/2026
 Participants: David, Fredrik, Marianna, Stenio, Tim, Viktor P.\
 Note-taker : Tim
