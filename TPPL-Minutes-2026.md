@@ -1,3 +1,26 @@
+# 10/09/26
+Participants: Eric, Mariana, Stenio, Tim, Viktor P.
+Note-taker: Tim
+
+## PRs
+
+- treepplr
+  - [PR 30](https://github.com/treeppl/treepplr/pull/30)/[PR 31](https://github.com/treeppl/treepplr/pull/31) : Fix parser/Better output
+    - Adding test
+
+- TreePPL
+  - [PR 169](https://github.com/treeppl/treeppl/pull/169) : Add all function
+    - Check if can be uplift it from miking
+    - Then we like
+  - [PR 170](https://github.com/treeppl/treeppl/pull/170) : Loader update
+    - Propagate change from miking side
+    - We like
+
+## Discussion
+
+Versifying : Search for CRAN and Pip standard.
+Write about the purpose we want to.
+
 # 03/09/26
 Participants: Fredrik, Mariana, Stenio, Tim, Viktor P., Erik
 Note-taker: Viktor P.
