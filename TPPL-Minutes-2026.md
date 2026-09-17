@@ -1,3 +1,15 @@
+# 17/09/2026
+Participants: David, Erik, Marianna, Tim, Viktor P.
+
+## Discussion
+- Version control between treeppl, trepplr, treppl-python
+  - Have same first 2 numbers but the last one can differ between treeppl, trepplr, treppl-python
+  - Proposal to discuss [here](https://github.com/treeppl/treeppl/discussions/171)
+- Owl replacement
+  - Make library with _one_ distribution, replace it, figure out parameterization, tests, documentation, etc. This should get a standardized workflow, which we document.
+  - Replace one distribution at a time, following and updating the workflow.
+  - Eventually look at matrices.
+
 # 10/09/26
 Participants: Eric, Mariana, Stenio, Tim, Viktor P.
 Note-taker: Tim
