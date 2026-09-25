@@ -1,3 +1,17 @@
+# 24/09/2026
+Participants: David, Erik, Fredrik, Tim, Viktor P.
+Note-taker : Tim
+
+- Decision regarding versioning among treeppl, trepplr, and treppl-python
+  - See [Discussion](https://github.com/treeppl/treeppl/discussions/171)
+
+- Replacement of Owl: Renaming distributions to align with STAN standards
+  - Adhering to STAN standards will provide access to their documentation
+  - Implement changes via 1 PR at a time
+  - Check the license
+
+- Organization for the TreePPL workshop
+
 # 17/09/2026
 Participants: David, Erik, Marianna, Tim, Viktor P.
 
