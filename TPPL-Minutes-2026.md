@@ -6,7 +6,7 @@ Note-taker : Tim
   - Correctness test implemented (use Python for handling). 
   - Verify test suite interaction and non-nix compatibility them we like.
 - Owl replacement: Current progress. 
-  - Produces self-contained treePPL with Normal from STAN. 
+  - Have a working self-contained treePPL with Normal from STAN. 
   - Check Bernoulli implementation with Claude.
 - macOS compatibility:
   - Remove Owl compilation optimization flags (will be purged when Owl).
