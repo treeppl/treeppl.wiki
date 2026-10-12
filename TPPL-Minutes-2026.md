@@ -1,5 +1,23 @@
+# 08/10/2026
+Participants: Erik, Fredrik, Marianna, Stenio, Tim, Viktor P.\
+Note-taker : Tim
+
+- Bug report : MCMC and new testing system.
+  - Correctness test implemented (use Python for handling). 
+  - Verify test suite interaction and non-nix compatibility them we like.
+- Owl replacement: Current progress. 
+  - Produces self-contained treePPL with Normal from STAN. 
+  - Check Bernoulli implementation with Claude.
+- macOS compatibility:
+  - Remove Owl compilation optimization flags (will be purged when Owl).
+- Changelog: 
+  - Allowing versions for treeppl, treepplr, and treeppl-python to diverge. 
+  - Create 3 pages, each with its own CHANGELOG.md pulling from the project root.
+- GitHub repositories (cleaning): treeppl, treepplr, treeppl-python, [treeppl.github.io](http://treeppl.github.io/).
+- Release paper: Draft due next Thursday morning.
+
 # 24/09/2026
-Participants: David, Erik, Fredrik, Tim, Viktor P.
+Participants: David, Erik, Fredrik, Tim, Viktor P. \
 Note-taker : Tim
 
 - Decision regarding versioning among treeppl, trepplr, and treppl-python
@@ -25,7 +43,7 @@ Participants: David, Erik, Marianna, Tim, Viktor P.
   - Eventually look at matrices.
 
 # 10/09/26
-Participants: Eric, Mariana, Stenio, Tim, Viktor P.
+Participants: Eric, Mariana, Stenio, Tim, Viktor P.\
 Note-taker: Tim
 
 ## PRs
