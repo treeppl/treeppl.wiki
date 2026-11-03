@@ -9,7 +9,7 @@ Note-taker : Tim
   - Have a working self-contained treePPL with Normal from STAN. 
   - Check Bernoulli implementation with Claude.
 - macOS compatibility:
-  - Remove Owl compilation optimization flags (will be purged when Owl).
+  - Remove Owl compilation optimization flags (will be purged when Owl will be replace).
 - Changelog: 
   - Allowing versions for treeppl, treepplr, and treeppl-python to diverge. 
   - Create 3 pages, each with its own CHANGELOG.md pulling from the project root.
