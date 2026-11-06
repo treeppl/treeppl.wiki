@@ -2,7 +2,8 @@
 Participants: David, Erik, Tim, Viktor P.
 
 Project Name Formatting (Report to next week)
-Pull Request: Discussion with each repo 
+Pull Request: [changelog](https://github.com/treeppl/treeppl.github.io/pull/62)
+ - Discussion for each repo 
 
 "For Loop Proposal": https://github.com/treeppl/treeppl/discussions/175
 - Utilize shadowing to resolve "if" and "for" statements.
