@@ -9,7 +9,7 @@ Participants: David, Erik, Tim, Viktor P.
   - Introduce the concept of "Function scope."
   - Assign one type per variable.
   - Ensure variables are always available.
-  - Propose replacing let with val (see ...).
+  - Propose replacing let with val (see [here](https://github.com/treeppl/treeppl/discussions/175#discussioncomment-19439676)).
 - Repository Cleanup at https://github.com/treeppl
   - miking/miking-dppl/treepplr_lfs: Remove.
   - treeppl-utils-python: Set to private.
