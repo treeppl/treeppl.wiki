@@ -1,23 +1,20 @@
 # 05/11/2026
 Participants: David, Erik, Tim, Viktor P.
 
-Project Name Formatting (Report to next week)
-
-Pull Request: [changelog](https://github.com/treeppl/treeppl.github.io/pull/62)
- - Discussion for each repo 
-
-"For Loop Proposal": https://github.com/treeppl/treeppl/discussions/175
-- Utilize shadowing to resolve "if" and "for" statements.
-- Introduce the concept of "Function scope."
-- Assign one type per variable.
-- Ensure variables are always available.
-- Propose replacing let with val (see ...).
-
-Repository Cleanup at https://github.com/treeppl
-- miking/miking-dppl/treepplr_lfs: Remove.
-- treeppl-utils-python: Set to private.
-- treeppl-vscode: Archive (if reversible; otherwise, update README).
-- .github: Depend on the future status of CHANGELOG.
+- Project Name Formatting (Report to next week)
+- Pull Request: [changelog](https://github.com/treeppl/treeppl.github.io/pull/62)
+  - Discussion for each repo 
+- "For Loop Proposal": https://github.com/treeppl/treeppl/discussions/175
+  - Utilize shadowing to resolve "if" and "for" statements.
+  - Introduce the concept of "Function scope."
+  - Assign one type per variable.
+  - Ensure variables are always available.
+  - Propose replacing let with val (see ...).
+- Repository Cleanup at https://github.com/treeppl
+  - miking/miking-dppl/treepplr_lfs: Remove.
+  - treeppl-utils-python: Set to private.
+  - treeppl-vscode: Archive (if reversible; otherwise, update README).
+  - .github: Depend on the future status of CHANGELOG.
 
 
 # 08/10/2026
