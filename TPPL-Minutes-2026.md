@@ -1,3 +1,14 @@
+# 12/11/2026
+Participants: Erik, Tim, Viktor P.
+
+- [Discussion : Propose replacing let with val](https://github.com/treeppl/treeppl/discussions/175#discussioncomment-19439676)
+  - approved 
+## PR 
+- TreePPL :
+  - [PR 178](https://github.com/treeppl/treeppl/pull/178) 
+    - remove the mcmc from the flag
+    - we like
+
 # 05/11/2026
 Participants: David, Erik, Tim, Viktor P.
 
