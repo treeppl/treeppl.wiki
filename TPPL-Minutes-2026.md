@@ -1,3 +1,11 @@
+# 19/11/2026
+Participants : Erik, Fredrik, Marianna, Stenio, Tim, Viktor P.
+
+- Naming convention : TreePPL, trepplr, treeppl-python
+- Presentation of the val semantics
+  - checking error messages
+- Parsing of the host rep model
+
 # 12/11/2026
 Participants: Erik, Tim, Viktor P.
 
