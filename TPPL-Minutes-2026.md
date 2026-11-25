@@ -1,5 +1,6 @@
 # 19/11/2026
-Participants : Erik, Fredrik, Marianna, Stenio, Tim, Viktor P.
+Participants : Erik, Fredrik, Marianna, Stenio, Tim, Viktor P. \
+Note-taker : Tim
 
 - Naming convention : TreePPL, trepplr, treeppl-python
 - Presentation of the val semantics
@@ -7,7 +8,8 @@ Participants : Erik, Fredrik, Marianna, Stenio, Tim, Viktor P.
 - Parsing of the host rep model
 
 # 12/11/2026
-Participants: Erik, Tim, Viktor P.
+Participants: Erik, Tim, Viktor P.\
+Note-taker : Tim
 
 - [Discussion : Propose replacing let with val](https://github.com/treeppl/treeppl/discussions/175#discussioncomment-19439676)
   - approved 
