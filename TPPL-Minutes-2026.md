@@ -1,8 +1,8 @@
 # 26/11/2026
-Participants : David, Erik, Fredrik, Marianna, Stenio, Tim, Viktor P.
+Participants : David, Erik, Fredrik, Marianna, Stenio, Tim, Viktor P. \
 Note-taker : Tim
 
-- Use LLM to generate TreePPL model for testing purpose
+- Try to use LLM to generate TreePPL model for testing purpose
 - Push "test models" out of lib => test/models
 - Revising the paper => direct benchmark result online on the website
 - treepplr related discussions
