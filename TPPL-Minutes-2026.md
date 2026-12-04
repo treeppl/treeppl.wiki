@@ -1,3 +1,26 @@
+# 03/12/2026
+Participants : Erik, Fredrik, Marianna, Tim, Viktor P. \
+Note-taker : Tim
+
+- PR
+  - TreePPL
+    - [PR 183](https://github.com/treeppl/treeppl/pull/183)  : Increase rejection default settings for test
+      - like it
+    - [PR 182](https://github.com/treeppl/treeppl/pull/182) : Fix quote in make
+      - like it
+    - [PR 181](https://github.com/treeppl/treeppl/pull/181) : new host rep version 
+      - tmp solution
+      - like it
+
+- TreePPL paper exemple discussion
+  - host-rep : docker image => zenodo 
+
+- AI usage (inventory and perspectives)
+  - Can be use to flag our flaw
+
+- Floating point absolute value (abs) to implement => Tim
+- MCMC : discussion for using incremental printing as unique option for MCMC 
+
 # 26/11/2026
 Participants : David, Erik, Fredrik, Marianna, Stenio, Tim, Viktor P. \
 Note-taker : Tim
