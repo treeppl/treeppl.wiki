@@ -18,7 +18,7 @@ Note-taker : Tim
 
 - In the paper we need to talk about the alignment point
 - SMC behavior :
-  - add warning on error message
+  - add warning if all particles died
 - Dev instruction
   - Write broken -> Tim
 
