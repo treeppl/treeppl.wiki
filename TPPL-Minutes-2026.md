@@ -1,3 +1,27 @@
+# 10/12/2026
+Participants : Fredrik, Marianna, Stenio, Tim, Viktor P. \
+Note-taker : Tim
+
+- PR
+  - TreePPL
+    - [PR 184](https://github.com/treeppl/treeppl/pull/184) : Replace let by val
+      - need to work on a alignment analysis
+      - we like
+  - Website
+    - [PR 63](https://github.com/treeppl/treeppl.github.io/pull/63) : Fix treepplr installation
+      - indentation and we like
+  - mi-stat
+    - [PR 3](https://github.com/miking-lang/mi-stats/pull/3) : Using distribution from STAN
+      - edges cases : discuss with STAN
+      - write on the website
+      - We like
+
+- In the paper we need to talk about the alignment point
+- SMC behavior :
+  - add warning on error message
+- Dev instruction
+  - Write broken -> Tim
+
 # 03/12/2026
 Participants : Erik, Fredrik, Marianna, Tim, Viktor P. \
 Note-taker : Tim
