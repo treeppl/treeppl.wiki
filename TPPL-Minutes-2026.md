@@ -1,5 +1,6 @@
 # 17/12/2026
 Participants : Erik, Fredrik, Marianna, Tim, Viktor P.
+Note-taker : Tim
 
 - PR 
   - TreePPL
