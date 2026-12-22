@@ -1,3 +1,17 @@
+# 17/12/2026
+Participants : Erik, Fredrik, Marianna, Tim, Viktor P.
+
+- PR 
+  - TreePPL
+    - [PR 185](https://github.com/treeppl/treeppl/pull/185) : moving from owl
+      - slower for univariate distribution
+      - faster for multivariate distribution
+      - support only float matrices for now
+      - Change : RateMatrix to RevRateMatrix, look at matrixMeanf
+      - we like
+
+- Next meeting the 14th of January, god jul and happy new year
+
 # 10/12/2026
 Participants : Fredrik, Marianna, Stenio, Tim, Viktor P. \
 Note-taker : Tim
